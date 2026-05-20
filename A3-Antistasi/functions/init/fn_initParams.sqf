@@ -32,7 +32,7 @@ A3A_paramTable = [
     ["autoSave", "autoSave", [], true],
     ["autoSaveInterval", "autoSaveInterval", [], 3600],
     ["distanceMission", "mRadius", [], 3000],
-    ["skillMult", "AISkill", [], 2],
+    ["skillMult", "AISkill", [], 4],
     ["civTraffic", "civTraffic", [], 2],
     ["civPedestrians", "civPedestrians", [], 10],
     ["limitedFT", "allowFT", [], true],									// backwards naming...
